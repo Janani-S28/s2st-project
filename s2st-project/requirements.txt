@@ -1,0 +1,12 @@
+﻿torch>=2.0
+torchaudio
+transformers
+datasets
+scikit-learn
+numpy
+soundfile
+librosa
+sacrebleu
+tqdm
+joblib
+sentence-transformers

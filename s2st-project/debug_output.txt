@@ -1,0 +1,23 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Starting test...
+Loading ASR...
+Loading weights:   0%|          | 0/167 [00:00<?, ?it/s]Loading weights: 100%|##########| 167/167 [00:00<00:00, 6095.42it/s]
+Traceback (most recent call last):
+  File "C:\Users\ADMIN\s2st-project\debug_script.py", line 12, in <module>
+    translator = pipeline("translation", model="Helsinki-NLP/opus-mt-en-fr")
+  File "c:\Users\ADMIN\s2st-project\.venv\Lib\site-packages\transformers\pipelines\__init__.py", line 742, in pipeline
+    normalized_task, targeted_task, task_options = check_task(task)
+                                                   ~~~~~~~~~~^^^^^^
+  File "c:\Users\ADMIN\s2st-project\.venv\Lib\site-packages\transformers\pipelines\__init__.py", line 355, in check_task
+    return PIPELINE_REGISTRY.check_task(task)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^
+  File "c:\Users\ADMIN\s2st-project\.venv\Lib\site-packages\transformers\pipelines\base.py", line 1338, in check_task
+    raise KeyError(f"Unknown task {task}, available tasks are {self.get_supported_tasks()}")
+KeyError: "Unknown task translation, available tasks are ['any-to-any', 'audio-classification', 'automatic-speech-recognition', 'depth-estimation', 'document-question-answering', 'feature-extraction', 'fill-mask', 'image-classification', 'image-feature-extraction', 'image-segmentation', 'image-text-to-text', 'keypoint-matching', 'mask-generation', 'ner', 'object-detection', 'sentiment-analysis', 'table-question-answering', 'text-classification', 'text-generation', 'text-to-audio', 'text-to-speech', 'token-classification', 'video-classification', 'zero-shot-audio-classification', 'zero-shot-classification', 'zero-shot-image-classification', 'zero-shot-object-detection']"
+ASR loaded.
+Loading Translator...
+
+[!] AN ERROR OCCURRED:
+"Unknown task translation, available tasks are ['any-to-any', 'audio-classification', 'automatic-speech-recognition', 'depth-estimation', 'document-question-answering', 'feature-extraction', 'fill-mask', 'image-classification', 'image-feature-extraction', 'image-segmentation', 'image-text-to-text', 'keypoint-matching', 'mask-generation', 'ner', 'object-detection', 'sentiment-analysis', 'table-question-answering', 'text-classification', 'text-generation', 'text-to-audio', 'text-to-speech', 'token-classification', 'video-classification', 'zero-shot-audio-classification', 'zero-shot-classification', 'zero-shot-image-classification', 'zero-shot-object-detection']"
+
+[!] FULL TRACEBACK:
